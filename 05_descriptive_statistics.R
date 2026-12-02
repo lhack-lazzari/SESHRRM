@@ -49,7 +49,7 @@ nrow(large_stems)
 summary(large_stems$twi_mean)
 
 # 2.4 twi-only model with a squared term ----
-# check relationship distribution - if the squared term is non significant a straight line is appropriate
+# checking relationship distribution. does a curve beat a straight line - comparing r2
 summary(lm(Z ~ twi_mean + I(twi_mean^2), data = large_stems))
 
 
@@ -60,7 +60,7 @@ summary(lm(Z ~ twi_mean + I(twi_mean^2), data = large_stems))
 
 
 # 2.5 crown area sensitivity ----
-# segmentation can split large crowns into multiple, repeated spearman tesst with stems above minimum m^2 crown area of 5, 10, 20
+# segmentation can split large crowns into multiple, repeated spearman tesst with stem nuance accounted
 # if rho stays roughly the same - small fragments are not driving result..
 
 # at least 5 m2
