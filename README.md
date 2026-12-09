@@ -56,6 +56,8 @@ Dataset files are not tracked in repo due to file sizes.
 
 Download all files at: <https://universityofexeteruk-my.sharepoint.com/:f:/r/personal/ch1266_exeter_ac_uk/Documents/SESHRRM_datasets?d=wda0d86482e55453c95e6f4b053dd340f&csf=1&web=1&e=eFlTda>
 
+Contact 'ch1266@exeter.ac.uk' for folder access.
+
 ## Site 1: Redwood Mountain Grove
 
 ### DEM
